@@ -1,0 +1,20 @@
+{
+  "name": "microsoft_agents_hosting_core",
+  "package": "microsoft-agents-hosting-core",
+  "version": "1.0.0",
+  "title": "مكتبة microsoft_agents_hosting_core — مكتبة microsoft_agents للغة APL للغة APL",
+  "description": "مكتبة microsoft_agents للغة APL. كلمات عربية للغة APL تلف حزمة microsoft_agents.",
+  "entry": "microsoft_agents_hosting_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "microsoft-agents-hosting-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "microsoft_agents_hosting_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-microsoft_agents_hosting_core"
+}
