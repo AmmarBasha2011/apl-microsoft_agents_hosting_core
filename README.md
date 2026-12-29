@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة microsoft_agents_hosting_core للغة APL
 
 مكتبة microsoft_agents للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `microsoft_agents`.
